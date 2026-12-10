@@ -35,3 +35,7 @@ The fixed reference and the wider use-rate analyses were chosen after earlier re
 - [Cho2017](https://doi.org/10.5524/100295)
 
 Raw EEG, fitted model weights, and submission correspondence are excluded. The participant numbers in the tables are the public datasets' identifiers. Code and included derived tables are released under the MIT license.
+
+---
+
+**Author:** [Yiming Shen](https://yimings.com.cn) · ORCID [0009-0004-6282-3755](https://orcid.org/0009-0004-6282-3755) · Project page: [yimings.com.cn/research/calibration-cohort-selection](https://yimings.com.cn/research/calibration-cohort-selection)
