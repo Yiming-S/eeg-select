@@ -38,4 +38,4 @@ Raw EEG, fitted model weights, and submission correspondence are excluded. The p
 
 ---
 
-**Author:** [Yiming Shen](https://yimings.com.cn) · ORCID [0009-0004-6282-3755](https://orcid.org/0009-0004-6282-3755) · Project page: [yimings.com.cn/research/calibration-cohort-selection](https://yimings.com.cn/research/calibration-cohort-selection)
+**Maintainer:** [Yiming Shen](https://yimings.com.cn) · ORCID [0009-0004-6282-3755](https://orcid.org/0009-0004-6282-3755) · Project page: [yimings.com.cn/research/calibration-cohort-selection](https://yimings.com.cn/research/calibration-cohort-selection)
